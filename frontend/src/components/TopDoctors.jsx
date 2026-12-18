@@ -8,10 +8,10 @@ const TopDoctors = () => {
     <div className=' flex flex-col items-center gap-4 text-gray-900 py-16 md:mx-10'>
         <h1 className='text-3xl font-medium'>Top Doctors to Book</h1>
         <p className=' sm:w-1/2 text-sm text-center '>Simply browse through our extensive list of trusted doctors.</p>
-        <div className='w-full grid  grid-cols-auto gap-4 pt-5 gap-y-6  px-3 sm:px-0
+        <div className='w-full grid   grid-cols-auto gap-4 pt-5 gap-y-6  px-3 sm:px-0
         '>
             {doctors.slice(0,10).map((item,index)=>(
-                <div onClick={()=>navigate(`/appointments${item.id}`)} key={index} className='border border-blue-200 rounded-xl overflow-hidden hover:-translate-y-2.5 cursor-pointer  transition-all'> 
+                <div onClick={()=>{navigate(`/appointments/${item._id}`);scrollTo(0,0)}} key={index} className='border border-blue-200 rounded-xl overflow-hidden hover:-translate-y-2.5 cursor-pointer  transition-all'> 
                     <img className='bg-blue-50' src={item.image} alt="" />
                     <div className='p-4'>
                         <div className='flex items-center gap-2 text-center text-green-500 text-sm'>
